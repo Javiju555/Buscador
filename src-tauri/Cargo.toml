@@ -28,7 +28,7 @@ tauri = { version = "2.10.0", features = ["unstable"] }
 tauri-plugin-log = "2"
 tauri-plugin-global-shortcut = "2"
 anyhow = "1.0"
-walkdir = "2.5"
+walkdir = "3.1"
 shlex = "2.0"
 arboard = "3.6"
 base64 = "0.23"
